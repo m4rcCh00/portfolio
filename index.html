@@ -207,6 +207,9 @@
   }
   .photo-row figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .work-card.wide .photo-row { grid-column: 1 / -1; }
+  .work-card.wide > div:first-child {
+    display: flex; flex-direction: column; justify-content: center;
+  }
   .work-card video {
     width: 100%; margin-top: 16px; display: block;
     border-radius: var(--radius); border: 1px solid var(--line);
@@ -466,15 +469,6 @@
           </figure>
         </div>
       </div>
-      <div class="work-card reveal">
-        <h3>CAD workshops &amp; SpeedCAD</h3>
-        <p>As President of the Mechanical Designer Club I plan and run introductory CAD workshops, SpeedCAD competitions, and vendor-led sessions with Autodesk SG and SolidWorks — getting more students confident in 3D design.</p>
-        <div class="tags">
-          <span class="tag">Fusion 360</span>
-          <span class="tag">Siemens NX</span>
-          <span class="tag">Teaching</span>
-        </div>
-      </div>
       <div class="work-card wide reveal">
         <div>
           <h3>Building Structo 3D dental printers</h3>
@@ -518,19 +512,12 @@
         </div>
       </div>
       <div class="work-card reveal">
-        <h3>Personal project: PX4 tuning & PID</h3>
-        <p>Teaching myself flight-controller tuning on my drone. I learned to re-flash the PX4 firmware onto the flight controller, pull the drone's .ulg flight logs, and tune from what the logs actually show — adjusting throttle settings and working through the PID controllers flight by flight. Fly, read the log, adjust, fly again.</p>
-        <video src="assets/maiden-flight.mp4" controls playsinline preload="metadata"
-               poster="assets/maiden-flight-poster.jpg" aria-label="Maiden flight"></video>
-        <p class="photo-caption">Maiden flight.</p>
-        <img class="shot" src="assets/qgc-sensors-onboard.jpg" alt="QGroundControl sensor setup page showing the drone's onboard sensors">
-        <p class="photo-caption">Sensors onboard.</p>
+        <h3>CAD workshops &amp; SpeedCAD</h3>
+        <p>As President of the Mechanical Designer Club I plan and run introductory CAD workshops, SpeedCAD competitions, and vendor-led sessions with Autodesk SG and SolidWorks — getting more students confident in 3D design.</p>
         <div class="tags">
-          <span class="tag">PX4</span>
-          <span class="tag">PID tuning</span>
-          <span class="tag">Firmware flashing</span>
-          <span class="tag">Flight log analysis (.ulg)</span>
-          <span class="tag">Throttle tuning</span>
+          <span class="tag">Fusion 360</span>
+          <span class="tag">Siemens NX</span>
+          <span class="tag">Teaching</span>
         </div>
       </div>
       <div class="work-card reveal">
@@ -541,14 +528,42 @@
           <span class="tag">Testing &amp; certification</span>
         </div>
       </div>
-      <div class="work-card reveal">
-        <h3>Aircraft maintenance in the RSAF</h3>
-        <p>Nearly two years as an Air Force Technician at Tengah Airbase: calibrated tools like torque wrenches, working strictly to job guides and technical orders — precision work where there is no room for guesswork.</p>
-        <img class="shot" src="assets/rsaf-jmt-india-2024.jpg" alt="About 200 military personnel in formation on an airfield apron before fighter jets, a white aircraft, and a control tower">
-        <p class="photo-caption">Represented unit in India, JMT 2024.</p>
-        <div class="tags">
-          <span class="tag">Precision maintenance</span>
-          <span class="tag">Procedure-driven work</span>
+      <div class="work-card wide reveal">
+        <div>
+          <h3>Personal project: PX4 tuning &amp; PID</h3>
+          <p>Teaching myself flight-controller tuning on my drone. I learned to re-flash the PX4 firmware onto the flight controller, pull the drone's .ulg flight logs, and tune from what the logs actually show — adjusting throttle settings and working through the PID controllers flight by flight. Fly, read the log, adjust, fly again.</p>
+          <div class="tags">
+            <span class="tag">PX4</span>
+            <span class="tag">PID tuning</span>
+            <span class="tag">Firmware flashing</span>
+            <span class="tag">Flight log analysis (.ulg)</span>
+            <span class="tag">Throttle tuning</span>
+          </div>
+        </div>
+        <div class="photo-slot">
+          <video src="assets/maiden-flight.mp4" controls playsinline preload="metadata"
+                 poster="assets/maiden-flight-poster.jpg" aria-label="Maiden flight"></video>
+          <p class="photo-caption">Maiden flight.</p>
+        </div>
+        <div class="photo-row">
+          <figure style="max-width:360px">
+            <img class="shot" src="assets/qgc-sensors-onboard.jpg" alt="QGroundControl sensor setup page showing the drone's onboard sensors">
+            <figcaption>Sensors onboard.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="work-card wide reveal">
+        <div>
+          <h3>Aircraft maintenance in the RSAF</h3>
+          <p>Nearly two years as an Air Force Technician at Tengah Airbase: calibrated tools like torque wrenches, working strictly to job guides and technical orders — precision work where there is no room for guesswork.</p>
+          <div class="tags">
+            <span class="tag">Precision maintenance</span>
+            <span class="tag">Procedure-driven work</span>
+          </div>
+        </div>
+        <div class="photo-slot">
+          <img src="assets/rsaf-jmt-india-2024.jpg" alt="About 200 military personnel in formation on an airfield apron before fighter jets, a white aircraft, and a control tower">
+          <p class="photo-caption">Represented unit in India, JMT 2024.</p>
         </div>
       </div>
     </div>
