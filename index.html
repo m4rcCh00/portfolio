@@ -207,6 +207,14 @@
   }
   .photo-row figcaption { font-size: 12.5px; color: var(--muted); margin-top: 6px; }
   .work-card.wide .photo-row { grid-column: 1 / -1; }
+  .work-card video {
+    width: 100%; margin-top: 16px; display: block;
+    border-radius: var(--radius); border: 1px solid var(--line);
+  }
+  .work-card img.shot {
+    width: 100%; margin-top: 14px;
+    border-radius: var(--radius); border: 1px solid var(--line);
+  }
 
   /* ---------- Achievements ---------- */
   .ach-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
@@ -512,6 +520,11 @@
       <div class="work-card reveal">
         <h3>Personal project: PX4 tuning & PID</h3>
         <p>Teaching myself flight-controller tuning on my drone. I learned to re-flash the PX4 firmware onto the flight controller, pull the drone's .ulg flight logs, and tune from what the logs actually show — adjusting throttle settings and working through the PID controllers flight by flight. Fly, read the log, adjust, fly again.</p>
+        <video src="assets/maiden-flight.mp4" controls playsinline preload="metadata"
+               poster="assets/maiden-flight-poster.jpg" aria-label="Maiden flight"></video>
+        <p class="photo-caption">Maiden flight.</p>
+        <img class="shot" src="assets/qgc-sensors-onboard.jpg" alt="QGroundControl sensor setup page showing the drone's onboard sensors">
+        <p class="photo-caption">Sensors onboard.</p>
         <div class="tags">
           <span class="tag">PX4</span>
           <span class="tag">PID tuning</span>
